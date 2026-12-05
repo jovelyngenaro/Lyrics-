@@ -1,2 +1,0 @@
-# Lyrics-
-opend this code
